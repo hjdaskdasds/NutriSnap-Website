@@ -492,6 +492,19 @@ p {
   box-shadow: 0 20px 60px rgba(30, 91, 77, 0.1);
 }
 
+.policy-notice {
+  margin: 24px 0 32px;
+  padding: 18px 20px;
+  border-left: 4px solid var(--coral-500);
+  border-radius: 18px;
+  background: rgba(255, 241, 234, 0.78);
+  color: var(--ink);
+}
+
+.policy-notice strong {
+  color: var(--green-900);
+}
+
 .privacy-card div {
   max-width: 730px;
 }
