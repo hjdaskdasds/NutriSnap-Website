@@ -5,6 +5,8 @@
 ## Key pages
 
 - [Home](https://hjdaskdasds.github.io/NutriSnap-Website/): What NextBite does and how it fits a GLP-1 week.
+- [Free GLP-1 tracker for iPhone](https://hjdaskdasds.github.io/NutriSnap-Website/free-glp-1-tracker/): What you can log for free and what NextBite Pro includes.
+- [Ozempic tracker for iPhone](https://hjdaskdasds.github.io/NutriSnap-Website/ozempic-tracker/): How to set up reminders and record doses and symptoms in NextBite.
 - [GLP-1 guides](https://hjdaskdasds.github.io/NutriSnap-Website/blog/): Practical nutrition guides for shot day, protein, nausea, and small meals.
 - [Shot day meal plan](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-shot-day-meal-plan.html): What to eat on Ozempic, Zepbound, or Mounjaro shot day, with a 48-hour plan and 20+ meal ideas.
 - [Protein when not hungry](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-protein-when-not-hungry.html): Daily protein targets, 20–40 g combos, and a small-appetite schedule.
