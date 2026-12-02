@@ -11,6 +11,8 @@
 - [Nausea food ladder](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-nausea-food-ladder.html): A step-by-step food ladder for GLP-1 nausea, plus red flags.
 - [High-protein small meals](https://hjdaskdasds.github.io/NutriSnap-Website/blog/high-protein-small-meals-glp-1.html): 30 small meal ideas with protein and calorie estimates.
 - [GLP-1 meal tracker apps](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-meal-tracker-apps.html): How to compare apps by protein, shot-day planning, dose context, logging speed, privacy, and price.
+- [GLP-1 constipation and bloating](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-constipation-bloating.html): Gentle fiber foods, fluids, movement, a daily routine, and red flags.
+- [Free 7-day GLP-1 meal plan](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-7-day-meal-plan.html): Seven days of small, high-protein meals with a grocery list and shot-day swaps.
 
 ## About
 
