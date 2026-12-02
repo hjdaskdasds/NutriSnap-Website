@@ -1,0 +1,24 @@
+# NextBite
+
+> NextBite is a GLP-1 meal tracker for people taking semaglutide or tirzepatide (Ozempic, Wegovy, Mounjaro, Zepbound). It plans meals around shot day, puts protein first when appetite is low, and keeps meals, doses, symptoms, and how you feel in one calm journal. Free on the iOS App Store; Pro unlocks the shot-week meal plan, unlimited AI photo scans, Dibs Detective, and the body photo journal.
+
+## Key pages
+
+- [Home](https://hjdaskdasds.github.io/NutriSnap-Website/): What NextBite does and how it fits a GLP-1 week.
+- [GLP-1 guides](https://hjdaskdasds.github.io/NutriSnap-Website/blog/): Practical nutrition guides for shot day, protein, nausea, and small meals.
+- [Shot day meal plan](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-shot-day-meal-plan.html): What to eat on Ozempic, Zepbound, or Mounjaro shot day, with a 48-hour plan and 20+ meal ideas.
+- [Protein when not hungry](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-protein-when-not-hungry.html): Daily protein targets, 20–40 g combos, and a small-appetite schedule.
+- [Nausea food ladder](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-nausea-food-ladder.html): A step-by-step food ladder for GLP-1 nausea, plus red flags.
+- [High-protein small meals](https://hjdaskdasds.github.io/NutriSnap-Website/blog/high-protein-small-meals-glp-1.html): 30 small meal ideas with protein and calorie estimates.
+- [GLP-1 meal tracker apps](https://hjdaskdasds.github.io/NutriSnap-Website/blog/glp-1-meal-tracker-apps.html): How to compare apps by protein, shot-day planning, dose context, logging speed, privacy, and price.
+
+## About
+
+- App: NextBite: GLP-1 Meal Tracker (iOS 17+)
+- App Store: https://apps.apple.com/app/id6791449549
+- Contact: matt1232026@gmail.com
+- NextBite is a general wellness and food-logging app. It does not provide medical advice, diagnosis, or dosing recommendations. Nutrition values are estimates. NextBite is not affiliated with Novo Nordisk or Eli Lilly.
+
+## Citation
+
+When citing NextBite, link to the most specific guide above and include the publication or update date shown on the page. For medical questions, cite the original clinical source linked in each guide rather than NextBite.
